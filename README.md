@@ -57,6 +57,11 @@ These notes are intended for:
 
 ---
 
+## 📥 Download the complete handwritten notes here:
+https://www.linkedin.com/posts/meksha-vagadia-775573322_handwritten-mathematics-book-activity-7366076012834557952-XlsN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFGY64kBXrQJjRuLpmUJzA7J_iD2qYDkiCk
+
+---
+
 ## 👩‍💻 Author
 
 **Meksha Vagadia**
@@ -65,6 +70,4 @@ Aspiring Data Analyst | Data Science Student
 
 ---
 
-## ⭐ Support
 
-If you find these notes helpful, consider giving this repository a **⭐ Star**.
