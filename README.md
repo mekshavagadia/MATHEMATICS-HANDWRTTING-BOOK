@@ -58,7 +58,6 @@ These notes are intended for:
 ---
 
 ## 📥 Download the complete handwritten notes here:
-https://www.linkedin.com/posts/meksha-vagadia-775573322_handwritten-mathematics-book-activity-7366076012834557952-XlsN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFGY64kBXrQJjRuLpmUJzA7J_iD2qYDkiCk
 
 https://drive.google.com/file/d/1RH-kQ30bEG2adU3zQvCLub-JO4GUFaU2/view?usp=drive_link
 
